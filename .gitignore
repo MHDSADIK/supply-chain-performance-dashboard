@@ -1,0 +1,4 @@
+*.pbix.bak
+.pbi/
+*.tmp
+.DS_Store 
