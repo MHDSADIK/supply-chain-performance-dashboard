@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard that shows where a supply chain makes money and where it leaks it, built on the DataCo Smart Supply Chain dataset.
 
-![Supply Chain Performance Dashboard](images/dashboard-overview.png)
+![Supply Chain Performance Dashboard](Images/dashboard-overview.png)
 
 ## Business Problem
 
